@@ -1,0 +1,6 @@
+{
+  "name": "Bitácora Docker",
+  "description": "Blog personal sobre Docker, contenedores, Docker Compose, seguridad y arquitectura en producción con gestor de artículos y moderación de comentarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
